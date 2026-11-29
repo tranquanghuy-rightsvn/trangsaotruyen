@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-11-29",
-    "day": 0,
-    "week": 107,
-    "month": 330,
-    "year": 561,
+    "as_of": "2026-11-30",
+    "day": 10,
+    "week": 108,
+    "month": 334,
+    "year": 571,
     "by_slug": {
       "anh-trai-15-giay": {
         "day": 0,
@@ -133,7 +133,7 @@
       },
       "dan-em-bien-thai-dan-anh-cung-chang-vua": {
         "day": 0,
-        "week": 9,
+        "week": 0,
         "month": 9,
         "year": 9
       },
@@ -209,6 +209,12 @@
         "month": 9,
         "year": 13
       },
+      "hop-dong-het-han": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "ke-san-moi-sap-bay": {
         "day": 0,
         "week": 0,
@@ -236,7 +242,7 @@
       "muoi-nam-cho-mot-loi-hoi-dap": {
         "day": 0,
         "week": 0,
-        "month": 6,
+        "month": 0,
         "year": 6
       },
       "nang-la-som-som-chieu-chieu": {

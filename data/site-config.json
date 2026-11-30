@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-11-30",
-    "day": 10,
-    "week": 108,
-    "month": 334,
+    "as_of": "2026-12-01",
+    "day": 0,
+    "week": 93,
+    "month": 324,
     "year": 571,
     "by_slug": {
       "anh-trai-15-giay": {
@@ -210,7 +210,7 @@
         "year": 13
       },
       "hop-dong-het-han": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -247,7 +247,7 @@
       },
       "nang-la-som-som-chieu-chieu": {
         "day": 0,
-        "week": 15,
+        "week": 0,
         "month": 15,
         "year": 15
       },
@@ -278,7 +278,7 @@
       "phu-quan-cua-ta-la-soi-doi-lot-cuu": {
         "day": 0,
         "week": 0,
-        "month": 10,
+        "month": 0,
         "year": 10
       },
       "phuong-hoang-me-hoac-chim-se": {

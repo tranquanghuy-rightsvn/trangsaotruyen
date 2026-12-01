@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-01",
+    "as_of": "2026-12-02",
     "day": 0,
-    "week": 93,
-    "month": 324,
+    "week": 87,
+    "month": 317,
     "year": 571,
     "by_slug": {
       "anh-trai-15-giay": {
@@ -91,7 +91,7 @@
       },
       "chim-hoang-yen-cua-ta-tong": {
         "day": 0,
-        "week": 9,
+        "week": 3,
         "month": 9,
         "year": 9
       },
@@ -230,7 +230,7 @@
       "khong-phai-ngoc-bach-ngot-van-ga-cho-thai-tu-gia-bac-kinh": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 7
       },
       "loi-xin-loi-den-muon": {

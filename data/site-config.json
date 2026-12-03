@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-04",
     "day": 0,
-    "week": 87,
-    "month": 317,
+    "week": 10,
+    "month": 308,
     "year": 571,
     "by_slug": {
       "anh-trai-15-giay": {
@@ -55,7 +55,7 @@
       },
       "ba-gay-me-les-toi-la-tong-cong-dai-nhan": {
         "day": 0,
-        "week": 9,
+        "week": 0,
         "month": 9,
         "year": 9
       },
@@ -91,7 +91,7 @@
       },
       "chim-hoang-yen-cua-ta-tong": {
         "day": 0,
-        "week": 3,
+        "week": 0,
         "month": 9,
         "year": 9
       },
@@ -145,13 +145,13 @@
       },
       "du-phu-nhan-cho-con-100-trieu-con-cung-khong-roi-xa-anh-ay": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
       "dung-bat-toi-chon-mot-trong-hai-nguoi": {
         "day": 0,
-        "week": 12,
+        "week": 0,
         "month": 12,
         "year": 12
       },
@@ -169,13 +169,13 @@
       },
       "ghen-tuong-cung-can-coi-tuoi-sao": {
         "day": 0,
-        "week": 7,
+        "week": 0,
         "month": 7,
         "year": 7
       },
       "gia-dinh-ca-man": {
         "day": 0,
-        "week": 14,
+        "week": 0,
         "month": 14,
         "year": 14
       },
@@ -284,7 +284,7 @@
       "phuong-hoang-me-hoac-chim-se": {
         "day": 0,
         "week": 0,
-        "month": 9,
+        "month": 0,
         "year": 9
       },
       "ruou-qua-moi-nguoi-trong-mong": {
@@ -343,7 +343,7 @@
       },
       "thieu-tuong-tra-xanh-cuop-vo-cua-nguoi-ta-roi": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
@@ -373,7 +373,7 @@
       },
       "tong-tai-ot-hiem-noi-thich-toi": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
@@ -397,7 +397,7 @@
       },
       "xuyen-vao-co-the-cua-cua-mot-ten-dan-ong-co-bap": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       }

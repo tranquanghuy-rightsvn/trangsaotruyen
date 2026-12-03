@@ -216,7 +216,7 @@
     btn.className = 'aff-btn';
     btn.href = opts.href || '#';
     btn.target = CFG.open_in_new_tab ? '_blank' : '_self';
-    btn.rel = 'nofollow sponsored noopener';
+    btn.rel = 'nofollow sponsored noopener noreferrer';
     btn.textContent = opts.buttonText || 'Xem ngay';
     btn.addEventListener('click', () => {
       countFire();

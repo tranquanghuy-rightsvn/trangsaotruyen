@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-04",
-    "day": 0,
-    "week": 10,
-    "month": 308,
-    "year": 571,
+    "as_of": "2026-12-05",
+    "day": 9,
+    "week": 19,
+    "month": 317,
+    "year": 580,
     "by_slug": {
       "anh-trai-15-giay": {
         "day": 0,
@@ -190,6 +190,12 @@
         "week": 0,
         "month": 10,
         "year": 10
+      },
+      "hoa-ra-em-chi-la-trach-nhiem": {
+        "day": 9,
+        "week": 9,
+        "month": 9,
+        "year": 9
       },
       "hom-nay-anh-cung-nho-em": {
         "day": 0,

@@ -1833,5 +1833,33 @@
     "year_views": 5537,
     "rating": null,
     "nominations": 0
+  },
+  {
+    "id": 62,
+    "slug": "bach-y-quy-y",
+    "title": "BẠCH Y QUỶ Y",
+    "author": "Ổ Mật Mật",
+    "genres": [
+      "co-trang"
+    ],
+    "tags": [
+      "HE",
+      "ân oán giang hồ",
+      "giải độc"
+    ],
+    "work_type": "viet",
+    "status": "full",
+    "chapter_count": 0,
+    "cover": "assets/truyen/bach-y-quy-y-500x750.webp",
+    "created_at": "2026-12-05T11:48:31+07:00",
+    "updated_at": "2026-12-05T11:48:31+07:00",
+    "created_by": "kimphungft@gmail.com",
+    "views": 0,
+    "day_views": 0,
+    "week_views": 0,
+    "month_views": 0,
+    "year_views": 0,
+    "rating": null,
+    "nominations": 0
   }
 ]

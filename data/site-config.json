@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-05",
-    "day": 9,
-    "week": 19,
-    "month": 317,
-    "year": 580,
+    "as_of": "2026-12-06",
+    "day": 35,
+    "week": 54,
+    "month": 329,
+    "year": 615,
     "by_slug": {
       "anh-trai-15-giay": {
         "day": 0,
@@ -65,16 +65,22 @@
         "month": 0,
         "year": 10
       },
+      "bach-y-quy-y": {
+        "day": 12,
+        "week": 12,
+        "month": 12,
+        "year": 12
+      },
       "ban-gai-loli-la-ten-bai-thien": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 7
       },
       "binh-sinh-hoan": {
         "day": 0,
         "week": 0,
-        "month": 9,
+        "month": 0,
         "year": 9
       },
       "ca-lo-nha-toi-deu-trong-sinh": {
@@ -192,7 +198,7 @@
         "year": 10
       },
       "hoa-ra-em-chi-la-trach-nhiem": {
-        "day": 9,
+        "day": 0,
         "week": 9,
         "month": 9,
         "year": 9
@@ -275,6 +281,12 @@
         "month": 0,
         "year": 10
       },
+      "nguoi-thay-the-ma-anh-khong-the-thay-the": {
+        "day": 13,
+        "week": 13,
+        "month": 13,
+        "year": 13
+      },
       "o-linh-gioi-nang-muu-sinh-lai-muu-ai": {
         "day": 0,
         "week": 0,
@@ -326,7 +338,7 @@
       "so-tay-nuoi-duong-tra-xanh-chinh-quy-hom-nay-tieu-tra-xanh-dong-kich-da-met-chua": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 7
       },
       "su-de-cua-ta-khong-tam-thuong": {
@@ -339,6 +351,12 @@
         "day": 0,
         "week": 0,
         "month": 0,
+        "year": 10
+      },
+      "thanh-mai-truc-ma-cua-toi": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
         "year": 10
       },
       "that-gia-bat-phan": {

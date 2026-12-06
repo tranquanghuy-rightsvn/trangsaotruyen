@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-06",
-    "day": 35,
-    "week": 54,
-    "month": 329,
-    "year": 615,
+    "as_of": "2026-12-07",
+    "day": 17,
+    "week": 61,
+    "month": 337,
+    "year": 632,
     "by_slug": {
       "anh-trai-15-giay": {
         "day": 0,
@@ -66,7 +66,7 @@
         "year": 10
       },
       "bach-y-quy-y": {
-        "day": 12,
+        "day": 0,
         "week": 12,
         "month": 12,
         "year": 12
@@ -149,6 +149,12 @@
         "month": 9,
         "year": 9
       },
+      "du-an-mang-thai-nam": {
+        "day": 9,
+        "week": 9,
+        "month": 9,
+        "year": 9
+      },
       "du-phu-nhan-cho-con-100-trieu-con-cung-khong-roi-xa-anh-ay": {
         "day": 0,
         "week": 0,
@@ -166,6 +172,12 @@
         "week": 0,
         "month": 10,
         "year": 10
+      },
+      "dung-to-tinh-voi-toi-tru-khi-muon-bi-toi-giu-lai": {
+        "day": 8,
+        "week": 8,
+        "month": 8,
+        "year": 8
       },
       "gap-lai-anh-sau-3-nam": {
         "day": 0,
@@ -218,12 +230,12 @@
       "hon-nhan-nay-von-la-mot-cai-bay": {
         "day": 0,
         "week": 0,
-        "month": 9,
+        "month": 0,
         "year": 13
       },
       "hop-dong-het-han": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -282,7 +294,7 @@
         "year": 10
       },
       "nguoi-thay-the-ma-anh-khong-the-thay-the": {
-        "day": 13,
+        "day": 0,
         "week": 13,
         "month": 13,
         "year": 13
@@ -354,7 +366,7 @@
         "year": 10
       },
       "thanh-mai-truc-ma-cua-toi": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10

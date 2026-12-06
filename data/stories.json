@@ -1977,5 +1977,29 @@
     "year_views": 6,
     "rating": null,
     "nominations": 0
+  },
+  {
+    "id": 67,
+    "slug": "toi-xuyen-khong-gap-tong-tai-ot-hiem",
+    "title": "Tôi Xuyên Không Gặp Tổng Tài Ớt Hiểm",
+    "author": "Long Long Team",
+    "genres": [
+      "dam-my"
+    ],
+    "tags": [],
+    "work_type": "viet",
+    "status": "full",
+    "chapter_count": 0,
+    "cover": "assets/truyen/toi-xuyen-khong-gap-tong-tai-ot-hiem-500x750.webp",
+    "created_at": "2026-12-07T04:08:28+07:00",
+    "updated_at": "2026-12-07T04:08:28+07:00",
+    "created_by": "trangsaotruyen@gmail.com",
+    "views": 0,
+    "day_views": 0,
+    "week_views": 0,
+    "month_views": 0,
+    "year_views": 0,
+    "rating": null,
+    "nominations": 0
   }
 ]

@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-08",
-    "day": 97,
-    "week": 168,
-    "month": 444,
-    "year": 739,
+    "as_of": "2026-12-09",
+    "day": 22,
+    "week": 180,
+    "month": 456,
+    "year": 751,
     "by_slug": {
       "anh-trai-15-giay": {
         "day": 0,
@@ -78,7 +78,7 @@
         "year": 7
       },
       "bao-cao-sep-toi-den-de-chuoc-porsche": {
-        "day": 20,
+        "day": 0,
         "week": 20,
         "month": 20,
         "year": 20
@@ -114,7 +114,7 @@
         "year": 10
       },
       "chong-toi-la-boss-khung-nhung-anh-ay-so-vo": {
-        "day": 8,
+        "day": 0,
         "week": 8,
         "month": 8,
         "year": 8
@@ -138,7 +138,7 @@
         "year": 9
       },
       "cuu-mang-anh-de-muon-toi-sinh-con": {
-        "day": 12,
+        "day": 0,
         "week": 12,
         "month": 12,
         "year": 12
@@ -192,7 +192,7 @@
         "year": 10
       },
       "dung-thang-the-nay-ma-cau-noi-toi-cong": {
-        "day": 8,
+        "day": 0,
         "week": 8,
         "month": 8,
         "year": 8
@@ -306,7 +306,7 @@
         "year": 21
       },
       "ngoan-luoi-nho-dua-ra-mot-chut-cho-toi-xem": {
-        "day": 7,
+        "day": 0,
         "week": 7,
         "month": 7,
         "year": 7
@@ -366,7 +366,7 @@
         "year": 8
       },
       "sau-khi-tinh-day-toi-phat-hien-minh-da-ket-hon-voi-ke-thu": {
-        "day": 1,
+        "day": 10,
         "week": 11,
         "month": 11,
         "year": 11
@@ -437,8 +437,14 @@
         "month": 7,
         "year": 7
       },
-      "toi-hen-ho-voi-thieu-chieu-cao-bac-kinh": {
+      "tinh-yeu-va-su-that": {
         "day": 12,
+        "week": 12,
+        "month": 12,
+        "year": 12
+      },
+      "toi-hen-ho-voi-thieu-chieu-cao-bac-kinh": {
+        "day": 0,
         "week": 12,
         "month": 12,
         "year": 12
@@ -450,19 +456,19 @@
         "year": 8
       },
       "toi-that-the-ke-thu-khong-doi-troi-chung-bat-toi-nuot-ngoc-trai": {
-        "day": 6,
+        "day": 0,
         "week": 6,
         "month": 6,
         "year": 6
       },
       "toi-xuyen-khong-gap-tong-tai-ot-hiem": {
-        "day": 8,
+        "day": 0,
         "week": 8,
         "month": 8,
         "year": 8
       },
       "tong-tai-mau-hong-phan-then-qua-hoa-gian-roi": {
-        "day": 7,
+        "day": 0,
         "week": 7,
         "month": 7,
         "year": 7
@@ -492,7 +498,7 @@
         "year": 7
       },
       "xuyen-khong-mot-cai-lien-ngheo": {
-        "day": 8,
+        "day": 0,
         "week": 8,
         "month": 8,
         "year": 8

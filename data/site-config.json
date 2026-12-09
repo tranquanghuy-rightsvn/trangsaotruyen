@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-09",
-    "day": 22,
-    "week": 180,
-    "month": 456,
-    "year": 751,
+    "as_of": "2026-12-10",
+    "day": 28,
+    "week": 208,
+    "month": 484,
+    "year": 779,
     "by_slug": {
       "anh-trai-15-giay": {
         "day": 0,
@@ -281,6 +281,12 @@
         "month": 0,
         "year": 7
       },
+      "lao-dai-game-cua-toi-hoa-ra-la-luc-thieu-gia": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "loi-xin-loi-den-muon": {
         "day": 0,
         "week": 0,
@@ -335,6 +341,12 @@
         "month": 9,
         "year": 9
       },
+      "oan-gia-cua-toi-hinh-nhu-thich-toi": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "phu-quan-cua-ta-la-soi-doi-lot-cuu": {
         "day": 0,
         "week": 0,
@@ -366,7 +378,7 @@
         "year": 8
       },
       "sau-khi-tinh-day-toi-phat-hien-minh-da-ket-hon-voi-ke-thu": {
-        "day": 10,
+        "day": 0,
         "week": 11,
         "month": 11,
         "year": 11
@@ -413,6 +425,12 @@
         "month": 7,
         "year": 7
       },
+      "thay-boi-noi-rang-chong-cua-toi-sau-nay-rat-xau": {
+        "day": 8,
+        "week": 8,
+        "month": 8,
+        "year": 8
+      },
       "thieu-tuong-tra-xanh-cuop-vo-cua-nguoi-ta-roi": {
         "day": 0,
         "week": 0,
@@ -438,7 +456,7 @@
         "year": 7
       },
       "tinh-yeu-va-su-that": {
-        "day": 12,
+        "day": 0,
         "week": 12,
         "month": 12,
         "year": 12

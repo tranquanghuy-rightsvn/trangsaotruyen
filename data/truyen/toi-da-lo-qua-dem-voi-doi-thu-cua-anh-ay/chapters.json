@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "n": 1,
+    "title": "Chương 1: Tôi ngủ với đối thủ của người yêu cũ",
+    "updated_at": "2026-12-10T07:58:22+07:00"
+  },
+  {
+    "n": 2,
+    "title": "Chương 2: Đội trưởng Tần, em đang làm gì vậy?",
+    "updated_at": "2026-12-10T07:58:22+07:00"
+  },
+  {
+    "n": 3,
+    "title": "Chương 3: Đội trưởng Tần, em nhìn bóng đi!",
+    "updated_at": "2026-12-10T07:58:22+07:00"
+  }
+]

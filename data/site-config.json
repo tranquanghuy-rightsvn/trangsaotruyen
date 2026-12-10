@@ -35,12 +35,18 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-10",
-    "day": 28,
-    "week": 208,
-    "month": 484,
-    "year": 779,
+    "as_of": "2026-12-11",
+    "day": 20,
+    "week": 228,
+    "month": 471,
+    "year": 799,
     "by_slug": {
+      "ai-moi-la-con-moi": {
+        "day": 8,
+        "week": 8,
+        "month": 8,
+        "year": 8
+      },
       "anh-trai-15-giay": {
         "day": 0,
         "week": 0,
@@ -92,7 +98,7 @@
       "ca-lo-nha-toi-deu-trong-sinh": {
         "day": 0,
         "week": 0,
-        "month": 10,
+        "month": 0,
         "year": 10
       },
       "cam-on-vi-chang-luon-o-ben": {
@@ -128,7 +134,7 @@
       "cong-luoc-alpha-cap-s": {
         "day": 0,
         "week": 0,
-        "month": 8,
+        "month": 0,
         "year": 8
       },
       "cuoc-doi-cua-ta-do-ta-lam-chu": {
@@ -146,7 +152,7 @@
       "cuu-toi-ban-than-cua-tong-tai-muon-nam-tren": {
         "day": 0,
         "week": 0,
-        "month": 8,
+        "month": 0,
         "year": 8
       },
       "da-lau-khong-gap-co-phu-nhan": {
@@ -282,7 +288,7 @@
         "year": 7
       },
       "lao-dai-game-cua-toi-hoa-ra-la-luc-thieu-gia": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -342,7 +348,7 @@
         "year": 9
       },
       "oan-gia-cua-toi-hinh-nhu-thich-toi": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -376,6 +382,12 @@
         "week": 0,
         "month": 0,
         "year": 8
+      },
+      "sau-khi-kim-chu-mat-tri-nho-toi-bat-dau-bia-chuyen-nhu-the-nay": {
+        "day": 9,
+        "week": 9,
+        "month": 9,
+        "year": 9
       },
       "sau-khi-tinh-day-toi-phat-hien-minh-da-ket-hon-voi-ke-thu": {
         "day": 0,
@@ -426,7 +438,7 @@
         "year": 7
       },
       "thay-boi-noi-rang-chong-cua-toi-sau-nay-rat-xau": {
-        "day": 8,
+        "day": 0,
         "week": 8,
         "month": 8,
         "year": 8
@@ -452,7 +464,7 @@
       "tin-do-be-cung": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 7
       },
       "tinh-yeu-va-su-that": {
@@ -460,6 +472,12 @@
         "week": 12,
         "month": 12,
         "year": 12
+      },
+      "toi-da-lo-qua-dem-voi-doi-thu-cua-anh-ay": {
+        "day": 3,
+        "week": 3,
+        "month": 3,
+        "year": 3
       },
       "toi-hen-ho-voi-thieu-chieu-cao-bac-kinh": {
         "day": 0,

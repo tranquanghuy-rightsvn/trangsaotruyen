@@ -35,14 +35,14 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-11",
-    "day": 20,
-    "week": 228,
-    "month": 471,
+    "as_of": "2026-12-12",
+    "day": 0,
+    "week": 219,
+    "month": 464,
     "year": 799,
     "by_slug": {
       "ai-moi-la-con-moi": {
-        "day": 8,
+        "day": 0,
         "week": 8,
         "month": 8,
         "year": 8
@@ -241,7 +241,7 @@
       },
       "hoa-ra-em-chi-la-trach-nhiem": {
         "day": 0,
-        "week": 9,
+        "week": 0,
         "month": 9,
         "year": 9
       },
@@ -384,7 +384,7 @@
         "year": 8
       },
       "sau-khi-kim-chu-mat-tri-nho-toi-bat-dau-bia-chuyen-nhu-the-nay": {
-        "day": 9,
+        "day": 0,
         "week": 9,
         "month": 9,
         "year": 9
@@ -434,7 +434,7 @@
       "that-gia-bat-phan": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 7
       },
       "thay-boi-noi-rang-chong-cua-toi-sau-nay-rat-xau": {
@@ -474,7 +474,7 @@
         "year": 12
       },
       "toi-da-lo-qua-dem-voi-doi-thu-cua-anh-ay": {
-        "day": 3,
+        "day": 0,
         "week": 3,
         "month": 3,
         "year": 3

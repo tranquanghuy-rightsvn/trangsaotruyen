@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-12",
-    "day": 0,
-    "week": 219,
-    "month": 464,
-    "year": 799,
+    "as_of": "2026-12-13",
+    "day": 19,
+    "week": 203,
+    "month": 474,
+    "year": 818,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
@@ -73,7 +73,7 @@
       },
       "bach-y-quy-y": {
         "day": 0,
-        "week": 12,
+        "week": 0,
         "month": 12,
         "year": 12
       },
@@ -88,6 +88,12 @@
         "week": 20,
         "month": 20,
         "year": 20
+      },
+      "bi-ep-ket-hon-toi-bia-ra-mot-nguoi-ban-trai-tien-si": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
       },
       "binh-sinh-hoan": {
         "day": 0,
@@ -296,7 +302,7 @@
       "loi-xin-loi-den-muon": {
         "day": 0,
         "week": 0,
-        "month": 9,
+        "month": 0,
         "year": 9
       },
       "muoi-nam-cho-mot-loi-hoi-dap": {
@@ -337,7 +343,7 @@
       },
       "nguoi-thay-the-ma-anh-khong-the-thay-the": {
         "day": 0,
-        "week": 13,
+        "week": 0,
         "month": 13,
         "year": 13
       },
@@ -425,9 +431,15 @@
         "month": 0,
         "year": 10
       },
+      "thai-tu-gia-nha-ho-ta-chi-muon-duoc-toi-bao-nuoi": {
+        "day": 9,
+        "week": 9,
+        "month": 9,
+        "year": 9
+      },
       "thanh-mai-truc-ma-cua-toi": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },

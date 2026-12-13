@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-13",
-    "day": 19,
-    "week": 203,
-    "month": 474,
+    "as_of": "2026-12-14",
+    "day": 0,
+    "week": 186,
+    "month": 466,
     "year": 818,
     "by_slug": {
       "ai-moi-la-con-moi": {
@@ -90,7 +90,7 @@
         "year": 20
       },
       "bi-ep-ket-hon-toi-bia-ra-mot-nguoi-ban-trai-tien-si": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -181,7 +181,7 @@
       },
       "du-an-mang-thai-nam": {
         "day": 0,
-        "week": 9,
+        "week": 0,
         "month": 9,
         "year": 9
       },
@@ -211,7 +211,7 @@
       },
       "dung-to-tinh-voi-toi-tru-khi-muon-bi-toi-giu-lai": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
@@ -254,7 +254,7 @@
       "hom-nay-anh-cung-nho-em": {
         "day": 0,
         "week": 0,
-        "month": 8,
+        "month": 0,
         "year": 8
       },
       "hom-nay-tong-giam-doc-lai-say-mui-huong-cua-toi": {
@@ -432,7 +432,7 @@
         "year": 10
       },
       "thai-tu-gia-nha-ho-ta-chi-muon-duoc-toi-bao-nuoi": {
-        "day": 9,
+        "day": 0,
         "week": 9,
         "month": 9,
         "year": 9

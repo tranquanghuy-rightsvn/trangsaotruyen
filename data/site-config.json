@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-14",
-    "day": 0,
-    "week": 186,
-    "month": 466,
-    "year": 818,
+    "as_of": "2026-12-15",
+    "day": 31,
+    "week": 120,
+    "month": 488,
+    "year": 849,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
@@ -83,9 +83,15 @@
         "month": 0,
         "year": 7
       },
+      "ban-trai-cu-la-ten-mat-day": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "bao-cao-sep-toi-den-de-chuoc-porsche": {
         "day": 0,
-        "week": 20,
+        "week": 0,
         "month": 20,
         "year": 20
       },
@@ -127,7 +133,7 @@
       },
       "chong-toi-la-boss-khung-nhung-anh-ay-so-vo": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
@@ -151,7 +157,7 @@
       },
       "cuu-mang-anh-de-muon-toi-sinh-con": {
         "day": 0,
-        "week": 12,
+        "week": 0,
         "month": 12,
         "year": 12
       },
@@ -205,7 +211,7 @@
       },
       "dung-thang-the-nay-ma-cau-noi-toi-cong": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
@@ -218,7 +224,7 @@
       "gap-lai-anh-sau-3-nam": {
         "day": 0,
         "week": 0,
-        "month": 9,
+        "month": 0,
         "year": 9
       },
       "ghen-tuong-cung-can-coi-tuoi-sao": {
@@ -325,7 +331,7 @@
       },
       "ngoan-luoi-nho-dua-ra-mot-chut-cho-toi-xem": {
         "day": 0,
-        "week": 7,
+        "week": 0,
         "month": 7,
         "year": 7
       },
@@ -397,7 +403,7 @@
       },
       "sau-khi-tinh-day-toi-phat-hien-minh-da-ket-hon-voi-ke-thu": {
         "day": 0,
-        "week": 11,
+        "week": 10,
         "month": 11,
         "year": 11
       },
@@ -493,7 +499,7 @@
       },
       "toi-hen-ho-voi-thieu-chieu-cao-bac-kinh": {
         "day": 0,
-        "week": 12,
+        "week": 0,
         "month": 12,
         "year": 12
       },
@@ -503,21 +509,33 @@
         "month": 8,
         "year": 8
       },
+      "toi-lo-bao-nuoi-ke-thu-khong-doi-troi-chung": {
+        "day": 11,
+        "week": 11,
+        "month": 11,
+        "year": 11
+      },
+      "toi-nhan-nham-dai-ca-truong-thanh-cho-cung": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "toi-that-the-ke-thu-khong-doi-troi-chung-bat-toi-nuot-ngoc-trai": {
         "day": 0,
-        "week": 6,
+        "week": 0,
         "month": 6,
         "year": 6
       },
       "toi-xuyen-khong-gap-tong-tai-ot-hiem": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
       "tong-tai-mau-hong-phan-then-qua-hoa-gian-roi": {
         "day": 0,
-        "week": 7,
+        "week": 0,
         "month": 7,
         "year": 7
       },
@@ -547,7 +565,7 @@
       },
       "xuyen-khong-mot-cai-lien-ngheo": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },

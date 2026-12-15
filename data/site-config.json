@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-15",
-    "day": 31,
-    "week": 120,
-    "month": 488,
+    "as_of": "2026-12-16",
+    "day": 0,
+    "week": 98,
+    "month": 477,
     "year": 849,
     "by_slug": {
       "ai-moi-la-con-moi": {
@@ -84,7 +84,7 @@
         "year": 7
       },
       "ban-trai-cu-la-ten-mat-day": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -403,7 +403,7 @@
       },
       "sau-khi-tinh-day-toi-phat-hien-minh-da-ket-hon-voi-ke-thu": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 11,
         "year": 11
       },
@@ -416,7 +416,7 @@
       "sep-toi-hinh-nhu-thich-toi": {
         "day": 0,
         "week": 0,
-        "month": 11,
+        "month": 0,
         "year": 11
       },
       "so-tay-nuoi-duong-tra-xanh-chinh-quy-hom-nay-tieu-tra-xanh-dong-kich-da-met-chua": {
@@ -487,7 +487,7 @@
       },
       "tinh-yeu-va-su-that": {
         "day": 0,
-        "week": 12,
+        "week": 0,
         "month": 12,
         "year": 12
       },
@@ -510,13 +510,13 @@
         "year": 8
       },
       "toi-lo-bao-nuoi-ke-thu-khong-doi-troi-chung": {
-        "day": 11,
+        "day": 0,
         "week": 11,
         "month": 11,
         "year": 11
       },
       "toi-nhan-nham-dai-ca-truong-thanh-cho-cung": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10

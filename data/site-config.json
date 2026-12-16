@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-16",
-    "day": 0,
-    "week": 98,
-    "month": 477,
-    "year": 849,
+    "as_of": "2026-12-17",
+    "day": 20,
+    "week": 90,
+    "month": 488,
+    "year": 869,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
@@ -182,7 +182,7 @@
       "di-tam-qua-phan-1": {
         "day": 0,
         "week": 0,
-        "month": 9,
+        "month": 0,
         "year": 9
       },
       "du-an-mang-thai-nam": {
@@ -251,6 +251,12 @@
         "month": 10,
         "year": 10
       },
+      "hoa-ra-dai-ca-truong-thich-toi": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "hoa-ra-em-chi-la-trach-nhiem": {
         "day": 0,
         "week": 0,
@@ -301,7 +307,7 @@
       },
       "lao-dai-game-cua-toi-hoa-ra-la-luc-thieu-gia": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -361,6 +367,12 @@
       },
       "oan-gia-cua-toi-hinh-nhu-thich-toi": {
         "day": 0,
+        "week": 0,
+        "month": 10,
+        "year": 10
+      },
+      "om-meo-di-danh-ghen-ai-ngo-gap-duoc-bac-si-dep-trai": {
+        "day": 10,
         "week": 10,
         "month": 10,
         "year": 10
@@ -457,7 +469,7 @@
       },
       "thay-boi-noi-rang-chong-cua-toi-sau-nay-rat-xau": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },

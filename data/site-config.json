@@ -35,15 +35,15 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-17",
-    "day": 20,
-    "week": 90,
-    "month": 488,
+    "as_of": "2026-12-18",
+    "day": 0,
+    "week": 70,
+    "month": 478,
     "year": 869,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
-        "week": 8,
+        "week": 0,
         "month": 8,
         "year": 8
       },
@@ -248,11 +248,11 @@
       "hang-xom-moi-la-nguoi-yeu-cu-cua-toi": {
         "day": 0,
         "week": 0,
-        "month": 10,
+        "month": 0,
         "year": 10
       },
       "hoa-ra-dai-ca-truong-thich-toi": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -372,7 +372,7 @@
         "year": 10
       },
       "om-meo-di-danh-ghen-ai-ngo-gap-duoc-bac-si-dep-trai": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -409,7 +409,7 @@
       },
       "sau-khi-kim-chu-mat-tri-nho-toi-bat-dau-bia-chuyen-nhu-the-nay": {
         "day": 0,
-        "week": 9,
+        "week": 0,
         "month": 9,
         "year": 9
       },
@@ -505,7 +505,7 @@
       },
       "toi-da-lo-qua-dem-voi-doi-thu-cua-anh-ay": {
         "day": 0,
-        "week": 3,
+        "week": 0,
         "month": 3,
         "year": 3
       },

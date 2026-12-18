@@ -2743,5 +2743,39 @@
     "year_views": 490,
     "rating": null,
     "nominations": 0
+  },
+  {
+    "id": 93,
+    "slug": "sau-khi-roi-gioi-giai-tri-toi-duoc-chong-cung-chieu",
+    "title": "Sau Khi Rời Giới Giải Trí, Tôi Được Chồng Cưng Chiều",
+    "author": "lam",
+    "genres": [
+      "hien-dai"
+    ],
+    "tags": [
+      "Ngôn tình hiện đại",
+      "hào môn thế gia",
+      "showbiz",
+      "sảng văn",
+      "nữ cường",
+      "ngọt sủng",
+      "chữa lành",
+      "cưới trước yêu sau hoặc vợ chồng đã kết hôn",
+      "HE."
+    ],
+    "work_type": "viet",
+    "status": "full",
+    "chapter_count": 0,
+    "cover": "assets/truyen/sau-khi-roi-gioi-giai-tri-toi-duoc-chong-cung-chieu-500x750.webp",
+    "created_at": "2026-12-19T01:11:33+07:00",
+    "updated_at": "2026-12-19T01:11:33+07:00",
+    "created_by": "trangsaotruyen@gmail.com",
+    "views": 0,
+    "day_views": 0,
+    "week_views": 0,
+    "month_views": 0,
+    "year_views": 0,
+    "rating": null,
+    "nominations": 0
   }
 ]

@@ -2777,5 +2777,39 @@
     "year_views": 0,
     "rating": null,
     "nominations": 0
+  },
+  {
+    "id": 94,
+    "slug": "me-toi-nhat-duoc-mot-nguoi-chong-giau-co",
+    "title": "Mẹ Tôi Nhặt Được Một Người Chồng Giàu Có",
+    "author": "lam",
+    "genres": [
+      "hien-dai"
+    ],
+    "tags": [
+      "Ngôn tình hiện đại",
+      "hào môn thế gia",
+      "sảng văn",
+      "ngọt sủng",
+      "hài hước",
+      "nữ cường",
+      "giới giải trí",
+      "mẹ con cùng gả vào hào môn",
+      "HE."
+    ],
+    "work_type": "viet",
+    "status": "full",
+    "chapter_count": 0,
+    "cover": "assets/truyen/me-toi-nhat-duoc-mot-nguoi-chong-giau-co-500x750.webp",
+    "created_at": "2026-12-19T01:12:51+07:00",
+    "updated_at": "2026-12-19T01:12:51+07:00",
+    "created_by": "trangsaotruyen@gmail.com",
+    "views": 0,
+    "day_views": 0,
+    "week_views": 0,
+    "month_views": 0,
+    "year_views": 0,
+    "rating": null,
+    "nominations": 0
   }
 ]

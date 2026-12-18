@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-18",
+    "as_of": "2026-12-19",
     "day": 0,
-    "week": 70,
-    "month": 478,
-    "year": 869,
+    "week": 90,
+    "month": 471,
+    "year": 889,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
@@ -140,7 +140,7 @@
       "chu-nho-dung-gia-vo-nua": {
         "day": 0,
         "week": 0,
-        "month": 12,
+        "month": 0,
         "year": 12
       },
       "cong-luoc-alpha-cap-s": {
@@ -317,6 +317,12 @@
         "month": 0,
         "year": 9
       },
+      "me-toi-nhat-duoc-mot-nguoi-chong-giau-co": {
+        "day": 0,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "muoi-nam-cho-mot-loi-hoi-dap": {
         "day": 0,
         "week": 0,
@@ -412,6 +418,12 @@
         "week": 0,
         "month": 9,
         "year": 9
+      },
+      "sau-khi-roi-gioi-giai-tri-toi-duoc-chong-cung-chieu": {
+        "day": 0,
+        "week": 10,
+        "month": 10,
+        "year": 10
       },
       "sau-khi-tinh-day-toi-phat-hien-minh-da-ket-hon-voi-ke-thu": {
         "day": 0,
@@ -518,7 +530,7 @@
       "toi-la-trai-thang-du-peter-cua-toi-hoi-khiem-ton-thi-toi-van-la-trai-thang": {
         "day": 0,
         "week": 0,
-        "month": 8,
+        "month": 0,
         "year": 8
       },
       "toi-lo-bao-nuoi-ke-thu-khong-doi-troi-chung": {
@@ -572,7 +584,7 @@
       "vo-cua-chau-trai": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 7
       },
       "xuyen-khong-mot-cai-lien-ngheo": {

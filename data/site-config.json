@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-20",
-    "day": 20,
-    "week": 71,
-    "month": 459,
-    "year": 889,
+    "as_of": "2026-12-21",
+    "day": 36,
+    "week": 107,
+    "month": 485,
+    "year": 925,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
@@ -128,7 +128,7 @@
       "chon-ve-cua-hai-cay-chi": {
         "day": 0,
         "week": 0,
-        "month": 10,
+        "month": 0,
         "year": 10
       },
       "chong-toi-la-boss-khung-nhung-anh-ay-so-vo": {
@@ -203,6 +203,12 @@
         "month": 12,
         "year": 12
       },
+      "dung-chay-nua-be-ngoan": {
+        "day": 7,
+        "week": 7,
+        "month": 7,
+        "year": 7
+      },
       "dung-khoa-cua-anh-co-chia-khoa": {
         "day": 0,
         "week": 0,
@@ -244,6 +250,12 @@
         "week": 0,
         "month": 0,
         "year": 15
+      },
+      "goa-phu-nhin-thay-chi-so-duc-vong-chu-ut-xin-tu-trong": {
+        "day": 12,
+        "week": 12,
+        "month": 12,
+        "year": 12
       },
       "hang-xom-moi-la-nguoi-yeu-cu-cua-toi": {
         "day": 0,
@@ -318,7 +330,7 @@
         "year": 9
       },
       "me-toi-nhat-duoc-mot-nguoi-chong-giau-co": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -420,7 +432,7 @@
         "year": 9
       },
       "sau-khi-roi-gioi-giai-tri-toi-duoc-chong-cung-chieu": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -472,6 +484,12 @@
         "week": 0,
         "month": 10,
         "year": 10
+      },
+      "thanh-mai-truc-ma-cua-toi-hinh-nhu-bi-toi-choi-hong-roi": {
+        "day": 6,
+        "week": 6,
+        "month": 6,
+        "year": 6
       },
       "that-gia-bat-phan": {
         "day": 0,
@@ -592,6 +610,12 @@
         "week": 0,
         "month": 8,
         "year": 8
+      },
+      "xuyen-sach-xong-ta-cung-dai-ma-vuong-nuoi-con-trai": {
+        "day": 11,
+        "week": 11,
+        "month": 11,
+        "year": 11
       },
       "xuyen-vao-co-the-cua-cua-mot-ten-dan-ong-co-bap": {
         "day": 0,

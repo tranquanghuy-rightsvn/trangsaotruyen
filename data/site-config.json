@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-21",
-    "day": 36,
-    "week": 107,
-    "month": 485,
+    "as_of": "2026-12-22",
+    "day": 0,
+    "week": 76,
+    "month": 471,
     "year": 925,
     "by_slug": {
       "ai-moi-la-con-moi": {
@@ -85,7 +85,7 @@
       },
       "ban-trai-cu-la-ten-mat-day": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -204,7 +204,7 @@
         "year": 12
       },
       "dung-chay-nua-be-ngoan": {
-        "day": 7,
+        "day": 0,
         "week": 7,
         "month": 7,
         "year": 7
@@ -212,7 +212,7 @@
       "dung-khoa-cua-anh-co-chia-khoa": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 10
       },
       "dung-thang-the-nay-ma-cau-noi-toi-cong": {
@@ -252,7 +252,7 @@
         "year": 15
       },
       "goa-phu-nhin-thay-chi-so-duc-vong-chu-ut-xin-tu-trong": {
-        "day": 12,
+        "day": 0,
         "week": 12,
         "month": 12,
         "year": 12
@@ -410,7 +410,7 @@
       "ruou-qua-moi-nguoi-trong-mong": {
         "day": 0,
         "week": 0,
-        "month": 7,
+        "month": 0,
         "year": 7
       },
       "sau-khi-bi-me-ruot-nem-len-giuong-tinh-nhan-toi-thanh-phu-nhan-hao-mon": {
@@ -486,7 +486,7 @@
         "year": 10
       },
       "thanh-mai-truc-ma-cua-toi-hinh-nhu-bi-toi-choi-hong-roi": {
-        "day": 6,
+        "day": 0,
         "week": 6,
         "month": 6,
         "year": 6
@@ -553,13 +553,13 @@
       },
       "toi-lo-bao-nuoi-ke-thu-khong-doi-troi-chung": {
         "day": 0,
-        "week": 11,
+        "week": 0,
         "month": 11,
         "year": 11
       },
       "toi-nhan-nham-dai-ca-truong-thanh-cho-cung": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -612,7 +612,7 @@
         "year": 8
       },
       "xuyen-sach-xong-ta-cung-dai-ma-vuong-nuoi-con-trai": {
-        "day": 11,
+        "day": 0,
         "week": 11,
         "month": 11,
         "year": 11

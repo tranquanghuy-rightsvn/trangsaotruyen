@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-23",
-    "day": 10,
+    "as_of": "2026-12-24",
+    "day": 20,
     "week": 86,
-    "month": 472,
-    "year": 935,
+    "month": 477,
+    "year": 955,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
@@ -265,7 +265,7 @@
       },
       "hoa-ra-dai-ca-truong-thich-toi": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -344,7 +344,7 @@
       "nang-la-som-som-chieu-chieu": {
         "day": 0,
         "week": 0,
-        "month": 15,
+        "month": 0,
         "year": 15
       },
       "nghe-noi-chim-cua-bui-tong-hinh-nhu-rat-lon": {
@@ -391,7 +391,7 @@
       },
       "om-meo-di-danh-ghen-ai-ngo-gap-duoc-bac-si-dep-trai": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -509,6 +509,12 @@
         "month": 8,
         "year": 8
       },
+      "thue-ban-trai-100-te": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "thuong-uyen-ky": {
         "day": 0,
         "week": 0,
@@ -558,7 +564,7 @@
         "year": 11
       },
       "toi-luoi-noi-chuyen-nam-than-lai-cu-thich-choc-toi": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -622,6 +628,12 @@
         "week": 11,
         "month": 11,
         "year": 11
+      },
+      "xuyen-thanh-hoa-khoi-qua-duong-toi-lai-cuoi-dai-phan-dien": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
       },
       "xuyen-vao-co-the-cua-cua-mot-ten-dan-ong-co-bap": {
         "day": 0,

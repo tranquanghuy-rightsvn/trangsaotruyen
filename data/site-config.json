@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-24",
-    "day": 20,
+    "as_of": "2026-12-25",
+    "day": 0,
     "week": 86,
-    "month": 477,
+    "month": 471,
     "year": 955,
     "by_slug": {
       "ai-moi-la-con-moi": {
@@ -122,7 +122,7 @@
       "chim-hoang-yen-cua-ta-tong": {
         "day": 0,
         "week": 0,
-        "month": 9,
+        "month": 3,
         "year": 9
       },
       "chon-ve-cua-hai-cay-chi": {
@@ -510,7 +510,7 @@
         "year": 8
       },
       "thue-ban-trai-100-te": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10
@@ -630,7 +630,7 @@
         "year": 11
       },
       "xuyen-thanh-hoa-khoi-qua-duong-toi-lai-cuoi-dai-phan-dien": {
-        "day": 10,
+        "day": 0,
         "week": 10,
         "month": 10,
         "year": 10

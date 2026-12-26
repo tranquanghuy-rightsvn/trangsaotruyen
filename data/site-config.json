@@ -35,11 +35,11 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-26",
-    "day": 0,
+    "as_of": "2026-12-27",
+    "day": 20,
     "week": 86,
-    "month": 423,
-    "year": 955,
+    "month": 414,
+    "year": 975,
     "by_slug": {
       "ai-moi-la-con-moi": {
         "day": 0,
@@ -122,7 +122,7 @@
       "chim-hoang-yen-cua-ta-tong": {
         "day": 0,
         "week": 0,
-        "month": 3,
+        "month": 0,
         "year": 9
       },
       "chon-ve-cua-hai-cay-chi": {
@@ -200,7 +200,7 @@
       "dung-bat-toi-chon-mot-trong-hai-nguoi": {
         "day": 0,
         "week": 0,
-        "month": 12,
+        "month": 0,
         "year": 12
       },
       "dung-chay-nua-be-ngoan": {
@@ -242,7 +242,7 @@
       "gia-dinh-ca-man": {
         "day": 0,
         "week": 0,
-        "month": 14,
+        "month": 0,
         "year": 14
       },
       "gio-tuyet-nam-ay": {
@@ -331,7 +331,7 @@
       },
       "me-toi-nhat-duoc-mot-nguoi-chong-giau-co": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -433,7 +433,7 @@
       },
       "sau-khi-roi-gioi-giai-tri-toi-duoc-chong-cung-chieu": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -551,6 +551,12 @@
         "month": 12,
         "year": 12
       },
+      "toi-khong-can-nam-chinh-toi-muon-thai-tu-gia": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
+      },
       "toi-la-trai-thang-du-peter-cua-toi-hoi-khiem-ton-thi-toi-van-la-trai-thang": {
         "day": 0,
         "week": 0,
@@ -610,6 +616,12 @@
         "week": 0,
         "month": 0,
         "year": 11
+      },
+      "vi-hon-phu-che-toi-khong-co-nao-toi-lien-doi-mot-chu-re-khac": {
+        "day": 10,
+        "week": 10,
+        "month": 10,
+        "year": 10
       },
       "vo-cua-chau-trai": {
         "day": 0,

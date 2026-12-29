@@ -35,10 +35,10 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-30",
     "day": 0,
-    "week": 50,
-    "month": 414,
+    "week": 40,
+    "month": 404,
     "year": 975,
     "by_slug": {
       "ai-moi-la-con-moi": {
@@ -296,7 +296,7 @@
       "hop-dong-het-han": {
         "day": 0,
         "week": 0,
-        "month": 10,
+        "month": 0,
         "year": 10
       },
       "ke-san-moi-sap-bay": {
@@ -571,7 +571,7 @@
       },
       "toi-luoi-noi-chuyen-nam-than-lai-cu-thich-choc-toi": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },

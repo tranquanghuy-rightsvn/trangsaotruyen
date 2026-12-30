@@ -35,9 +35,9 @@
   },
   "ga": "",
   "chapters_new": {
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "day": 0,
-    "week": 40,
+    "week": 20,
     "month": 404,
     "year": 975,
     "by_slug": {
@@ -511,7 +511,7 @@
       },
       "thue-ban-trai-100-te": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
@@ -643,7 +643,7 @@
       },
       "xuyen-thanh-hoa-khoi-qua-duong-toi-lai-cuoi-dai-phan-dien": {
         "day": 0,
-        "week": 10,
+        "week": 0,
         "month": 10,
         "year": 10
       },
